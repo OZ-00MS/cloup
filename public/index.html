@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="icon" href="https://raw.githubusercontent.com/OZ-00MS/source/refs/heads/main/space%20a/icon.jpg" type="image/png" />
+  <link href="https://fonts.googleapis.com/css2?family=Playwrite+AU+SA:wght@100..400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="stayle.css">
+  <title>Login Page with Vanta Globe</title>
+</head>
+
+<body>
+  <div id="your-element-selector"></div>
+<div class="login-container">
+  <form id="loginForm">
+    <h2>Login</h2>
+
+    <!-- Username input -->
+    <div class="input-group">
+      <i class="fa-solid fa-user"></i>
+      <input type="text" placeholder="Username" name="username" required title="admin">
+    </div>
+
+    <!-- Password input -->
+    <div class="input-group">
+      <i class="fa-solid fa-lock"></i>
+      <input type="password" placeholder="Password" name="password" required title="1234">
+    </div>
+
+    <!-- ✅ SAME LINE: Remember me + Forgot password -->
+    <div class="login-options">
+      <label class="remember-me">
+        <input type="checkbox" id="rememberMe">
+        Remember me
+      </label>
+      <a href="#" class="forgot-password">Forgot password?</a>
+    </div>
+
+    <!-- Submit button -->
+    <button type="submit">Login</button>
+
+    <!-- Message container -->
+    <p id="loginMessage" style="color:white; margin-top:10px;"></p>
+  </form>
+
+  <p class="signup-text">
+    Don’t have an account ?
+    <a href="#" class="signup-link">Sign up</a>
+  </p>
+</div>
+
+  <!-- Vanta.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.globe.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
+
